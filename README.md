@@ -20,6 +20,7 @@
   <li>Windows 11 with Sysmon installed for enriched telemetry and Wazuh agent for monitoring.</li>
   <li>Headless Debian 13 with Apache2 server and Docker, Wazuh agent installed for monitoring.</li>
   <li>Ubuntu LTS with Wazuh server (indexer + dashboard) as an SIEM/XDR and Suricata for IDS/IPS capability.</li>
+  <li>Through the cloud, Shuffle as SOAR that will send certain Wazuh alerts to JIRA Service Management for ticket creation.</li>
   <li>OpenWRT for router firmware and networking experiments.</li>
   <li>Devuan Excalibur 6, duplicate of my host machine where I things before applying it to my machine.</li>
   <li>Ventoy for when I need to flash a USB thumb drive with it.</li>
@@ -30,4 +31,4 @@
   The design keeps the production-like Windows domain clean and predictable while giving me a sandbox full of different operating systems and network tools that I can break, rebuild, or reconfigure without consequence. It’s a practical balance between stability for identity and DNS work and maximum freedom for everything else.
 </p>
 
-![Current Homelab Setup](https://github.com/b4h4w/Homelabs/blob/1bb54bb85f4f6d8808bdd07f8d4e788e15c3a60e/Images/Current_homelab.drawio.png)
+![Current Homelab Setup](https://github.com/b4h4w/Homelabs/blob/e37e2ef9c3f64f1e140eeee5fb72f3934e9f0b8f/Images/Current_homelab_with_SOAR.drawio.png)
