@@ -32,3 +32,11 @@
 </p>
 
 ![Current Homelab Setup](https://github.com/b4h4w/Homelabs/blob/e37e2ef9c3f64f1e140eeee5fb72f3934e9f0b8f/Images/Current_homelab_with_SOAR.drawio.png)
+
+<p style="color: var(--text-muted); margin-bottom: 0;">
+  A more detailed look at my cybersecurity homelab.
+
+![Detailed_SOC_Homelab](https://github.com/b4h4w/Homelabs/blob/aa8f7f92fa276e6430165a24c1a30a11abbba1c8/Images/SOC_homelab_SOAR.drawio.png)
+
+![Homelab_screenshot](https://github.com/b4h4w/Homelabs/blob/08cf85c7ee4587a4325fbcae4a843c493f53171e/Screenshots/SOC_GUI_Screenshot.png)
+</p>
