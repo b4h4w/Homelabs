@@ -35,8 +35,11 @@
 
 <p style="color: var(--text-muted); margin-bottom: 0;">
   A more detailed look at my cybersecurity homelab.
-
+  
 ![Detailed_SOC_Homelab](https://github.com/b4h4w/Homelabs/blob/aa8f7f92fa276e6430165a24c1a30a11abbba1c8/Images/SOC_homelab_SOAR.drawio.png)
 
-![Homelab_screenshot](https://github.com/b4h4w/Homelabs/blob/08cf85c7ee4587a4325fbcae4a843c493f53171e/Screenshots/SOC_GUI_Screenshot.png)
+<p style="color: var(--text-muted); margin-bottom: 0;">
+  Goal for end-to-end experience.
+  
+![Plan Homelab](https://github.com/b4h4w/Homelabs/blob/eac74d5cb6fc1b7b2f2aeebf414a444a249cf86c/Images/SOC_homelab_End-to-End_Experience.png)
 </p>
